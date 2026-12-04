@@ -1,0 +1,299 @@
+{
+ "alpine-hut-peaks": {
+  "slug": "alpine-hut-peaks",
+  "source": "sarmat-batagov-3OnNzf7eayk-unsplash.jpg",
+  "alt": "Wooden hut in a golden alpine meadow beneath jagged rock peaks and drifting cloud",
+  "collection": "peaks",
+  "credit": "Sarmat Batagov / Unsplash",
+  "width": 4000,
+  "height": 5000,
+  "ratio": 0.8,
+  "widths": [
+   480,
+   960,
+   1440,
+   2048,
+   2560
+  ],
+  "base": "/media/images/alpine-hut-peaks/alpine-hut-peaks",
+  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACQBQCdASoTABgAPtFgqE+oJSOiKAgBABoJQBYhmUZct/8AqXSpE788FRaJCcdvGc2s2P9AAAD+4T8aAwYOCqxm8RSWm++EiYRzMYUPMXj3zeqMH4fpZ2sFRyShygwg8aG7E7GuD2zoiQfpniEBA4xE5H0uq16sEvmXtzA8bIU8KsOrx0eUM+zT79fQqF6MRsOToGgns5FAwTK2GUPnDv58gyF6k7tA6kFXT9Q4/Bj9XBq49ZL2v2j9CUr9t/T9c2y/wAAA",
+  "color": "#766d5b"
+ },
+ "mountain-cloud-summit": {
+  "slug": "mountain-cloud-summit",
+  "source": "pexels-pakkontrack-40855292.jpg",
+  "alt": "Rugged mountain summit wrapped in warm drifting cloud",
+  "collection": "peaks",
+  "credit": "pakkontrack / Pexels",
+  "width": 5600,
+  "height": 4000,
+  "ratio": 1.4,
+  "widths": [
+   480,
+   960,
+   1440,
+   2048,
+   2560
+  ],
+  "base": "/media/images/mountain-cloud-summit/mountain-cloud-summit",
+  "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABwBACdASoYABEAPtFWpU0oJKOiMBgIAQAaCWMAyJgQkxB5gx9TPD/0ospgAAD+1aSD+wTo35y5wVAuI3EioZuOB516hab9vtvn64d7HpedkksxOxj9EFee1fkAsF1cD066SWqrYm0kEgmL91AAAA==",
+  "color": "#69523c"
+ },
+ "hilltop-viewpoint": {
+  "slug": "hilltop-viewpoint",
+  "source": "premium_photo-1795566615139-f76a821f664a.avif",
+  "alt": "Traveller sitting on a wooden deck looking toward a hazy mountain at sunrise",
+  "collection": "peaks",
+  "credit": "Unsplash+",
+  "width": 736,
+  "height": 981,
+  "ratio": 0.7503,
+  "widths": [
+   480,
+   736
+  ],
+  "base": "/media/images/hilltop-viewpoint/hilltop-viewpoint",
+  "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAQBQCdASoSABgAPtFSpEuoJKOhsBgMAQAaCWMArhwQ728THvMAFVYxM4yQi9Jt4aAAAP7tR15OJqCuWin79IePBfUedk3asSQg5J6R2XQSDyZk7tLirDp7HzekGuGMb3o8kt9b/+SaBiJiu4USY3uqfUp2cdBOJyyNiA+9PGntq4/11KgnFfTqvv4gAA==",
+  "color": "#7e7a6d"
+ },
+ "alpine-lake-shore": {
+  "slug": "alpine-lake-shore",
+  "source": "pexels-yashbhardwaj18-39686789.jpg",
+  "alt": "Turquoise alpine lake with a pebble shore, pine forest and snow-dusted peaks",
+  "collection": "lakes",
+  "credit": "yashbhardwaj18 / Pexels",
+  "width": 4480,
+  "height": 6720,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   960,
+   1440,
+   2048,
+   2560
+  ],
+  "base": "/media/images/alpine-lake-shore/alpine-lake-shore",
+  "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACwBACdASoQABgAPtFWo0uoJKMhsAgBABoJZgCdMoAlwRick4o+P12HjVC58awAAP5PEMP7zYiZDyPvj4r/hKtmeZwyO+qNECTj2UiuRlaUGdLHJ/iWcwTb9QY3kmRYG95fkF4wuLHao32PwCcRbg6ZszwnJ9NPp7pC+pOcbjmqjCdujqE3wdJ+rA+qzmzA/qIT9erJW5WY/ZPQ4xyztuGRJMh9TjDCcU9vgR9Jt/gAAA==",
+  "color": "#50655d"
+ },
+ "treeline-reflection": {
+  "slug": "treeline-reflection",
+  "source": "pexels-imangholamiyan-39947319.jpg",
+  "alt": "Bare trees mirrored in still teal water",
+  "collection": "lakes",
+  "credit": "imangholamiyan / Pexels",
+  "width": 5760,
+  "height": 3840,
+  "ratio": 1.5,
+  "widths": [
+   480,
+   960,
+   1440,
+   2048,
+   2560
+  ],
+  "base": "/media/images/treeline-reflection/treeline-reflection",
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwBACdASoYABAAPtFUo0uoJKMhsAgBABoJbACdMoR4PoADq3JnmZ0T0GqfzfK9rIAA/vMcbBad/pvMlPO2oip6+bF/zGFnImNYzxE+BXUk2+0Gq2Nz20eCbLvhKZqFHMhtSl+XmOO+c9FpPEREDcTmbAg+6KPYCCMPtrzdO6TMqy5vxa0n7O09vgGxTdgBgIAAAA==",
+  "color": "#2f7574"
+ },
+ "coast-long-exposure": {
+  "slug": "coast-long-exposure",
+  "source": "petra-reid-HjpdJvX6A3o-unsplash.jpg",
+  "alt": "Long-exposure sea and green headland under a soft dusk sky",
+  "collection": "lakes",
+  "credit": "Petra Reid / Unsplash",
+  "width": 4480,
+  "height": 6720,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   960,
+   1440,
+   2048,
+   2560
+  ],
+  "base": "/media/images/coast-long-exposure/coast-long-exposure",
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoQABgAPtFWo0uoJKMhsAgBABoJZQC7AGlWsA2ixLKrI8AA/pBIALy7L19LNSan/+0x8aOX7lpfrsHhXsz5MsskheTcof3MgUBotxaUUzNE6uAIeh4fffgAAAA=",
+  "color": "#a7a3a1"
+ },
+ "breaking-waves-sail": {
+  "slug": "breaking-waves-sail",
+  "source": "pexels-selimkrdy-38817214.jpg",
+  "alt": "Waves breaking over dark rocks on an emerald sea with a distant sailboat",
+  "collection": "coast",
+  "credit": "selimkrdy / Pexels",
+  "width": 4672,
+  "height": 7008,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   960,
+   1440,
+   2048,
+   2560
+  ],
+  "base": "/media/images/breaking-waves-sail/breaking-waves-sail",
+  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoQABgAPtFapEwoJSOiMAgBABoJagC7AGlXYgoW23LBrJTjAAD+WYDa3RUFYs7QRXZHfZYh/UCxQblVFOfd9DULgED/unHz5R9WHH/hq/aNuyZy+eR8wFA4y9yyDhduEX5cOifLryHAoaY4cWVpAGkAAAA=",
+  "color": "#92aebe"
+ },
+ "palm-blue-sky": {
+  "slug": "palm-blue-sky",
+  "source": "pexels-rupinder-singh-2744173-11837401.jpg",
+  "alt": "Lone palm tree leaning into a clear blue sky with a daytime moon",
+  "collection": "coast",
+  "credit": "Rupinder Singh / Pexels",
+  "width": 4000,
+  "height": 5000,
+  "ratio": 0.8,
+  "widths": [
+   480,
+   960,
+   1440,
+   2048,
+   2560
+  ],
+  "base": "/media/images/palm-blue-sky/palm-blue-sky",
+  "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAADwBACdASoTABgAPtFcp04oJSOiKAqpABoJbACdMoRwMNKBH+hdC2v/y6tynme5b3wA+bVpEU35iqJKjqJXU8TCiVtzzlSsYcAA8V1H48NcgZtrLrV3EWcGYWHvHGU7kQMPH/1971EEV33vUT+5kc55+YPGH1o6Hm9ifcdWReGVuS/CNfrHG6YaT3yu1CNbpJV7CXQuym8AnEG44GJHUvXy2jtDcgAA",
+  "color": "#399ab5"
+ },
+ "autumn-forest-road": {
+  "slug": "autumn-forest-road",
+  "source": "pexels-tobiandchris-18968110.jpg",
+  "alt": "Gravel road curving through a pine forest lit by golden autumn larches",
+  "collection": "forests",
+  "credit": "tobiandchris / Pexels",
+  "width": 4640,
+  "height": 6960,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   960,
+   1440,
+   2048,
+   2560
+  ],
+  "base": "/media/images/autumn-forest-road/autumn-forest-road",
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADwBACdASoQABgAPtFUo0uoJKMhsAgBABoJagCdMoR3CSAA7ZmXti8DmSuDrlwE2wAA/sKyob7qyQ21f9/yXnjdvLlDnZUdOUsCWlEDwLPALSbwyucWPB7I/1vncO5TWr4AW8D5ExVNTp7Nqr59PkcBAKFrHWhkUqpjruZfstw4dBeVL6eucGHDGbR6u/bdQAA=",
+  "color": "#6d5a3f"
+ },
+ "autumn-canopy": {
+  "slug": "autumn-canopy",
+  "source": "pexels-nbasak-34469327.jpg",
+  "alt": "Looking up through orange autumn maple leaves to a blue sky",
+  "collection": "forests",
+  "credit": "nbasak / Pexels",
+  "width": 6144,
+  "height": 8160,
+  "ratio": 0.7529,
+  "widths": [
+   480,
+   960,
+   1440,
+   2048,
+   2560
+  ],
+  "base": "/media/images/autumn-canopy/autumn-canopy",
+  "lqip": "data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAADwBQCdASoSABgAPtFepU6oJSMiKAqpABoJbACdMoR1ZoM3Gu3AFNIYb/PHRLk0PebM7yO2hSsrAAD+zFUyi6eviytYydVDaY+U5WwyDBNPGZFx/vgS4jmZZTzLZFMFVviUjePfbaYJGoZdAvJ52a1vYAgBhbdN0kWy7yE2PKGq8bIJAhkuoh72yB46/eD+SNkjmV9zz6MorwpFLiWhMZHki1EetLkcnsJUt37hbNlgjBg4dczWKxoFYxBevnTBQUNaJqv1pMXzyqUYCOQmyfhcdsZsWKRrH+iJcQO/SQA4y36u3BUB6oLEVP78YLMgAAA=",
+  "color": "#9d806f"
+ },
+ "berries-distant-spire": {
+  "slug": "berries-distant-spire",
+  "source": "pexels-kathleen-e-691078112-39931212.jpg",
+  "alt": "Red berries framing a distant spire above autumn trees",
+  "collection": "forests",
+  "credit": "Kathleen E / Pexels",
+  "width": 4000,
+  "height": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   960,
+   1440,
+   2048,
+   2560
+  ],
+  "base": "/media/images/berries-distant-spire/berries-distant-spire",
+  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABwBACdASoQABgAPtFUo0uoJKMhsAgBABoJYgDCgYvq4Tbax+juDumsdevW4AD+8JiTsVHu/U1MsMByhBFxPAaTi+q41YzLLEMa7U7HVbxKq78HKty8YgVQtVRbB9xMdNErUHRtxsObaZtS3xSgKJKhWHRzOXTXGdbWi+wwTPwK/wNGJJJ1RRlLR9faCd0u06cQkGVuCcAAAA==",
+  "color": "#838d7a"
+ },
+ "deer-at-dusk": {
+  "slug": "deer-at-dusk",
+  "source": "michal-petras-aFWjvl5FqwA-unsplash.jpg",
+  "alt": "A herd of deer crossing a green field beneath a pink dusk sky",
+  "collection": "wild",
+  "credit": "Michal Petras / Unsplash",
+  "width": 6048,
+  "height": 4032,
+  "ratio": 1.5,
+  "widths": [
+   480,
+   960,
+   1440,
+   2048,
+   2560
+  ],
+  "base": "/media/images/deer-at-dusk/deer-at-dusk",
+  "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoYABAAPtFWpUwoJKOiMAgBABoJZgCdMoQL+BNuDwvIjr/iAAD+Ut3PMNtZwIqu21KCmWbcbWVearprtLpY59BynonwPcF65VEoAYlIGyIrZ9ZHVpPxnypykUguYVhPGkASQAAA",
+  "color": "#a9876f"
+ },
+ "goldfinches-thistle": {
+  "slug": "goldfinches-thistle",
+  "source": "matsvei-liatkouski-RvTYxm3rrws-unsplash.jpg",
+  "alt": "Goldfinches perched on frosted thistle stems",
+  "collection": "wild",
+  "credit": "Matsvei Liatkouski / Unsplash",
+  "width": 3529,
+  "height": 4705,
+  "ratio": 0.7501,
+  "widths": [
+   480,
+   960,
+   1440,
+   2048,
+   2560
+  ],
+  "base": "/media/images/goldfinches-thistle/goldfinches-thistle",
+  "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBQCdASoSABgAPtFSoUwoJCMiMBgMAQAaCWcAAC7Qw0jG/YY/XEN9qRhOWDYF9ltDKAAA/vYQgrW1kTQWMjNoab5RuD1OI2+Wn0XrtZugdxUGUyAjsLU6xMHHoI3Q0zdZK5qzIDo+KlogYyiRTfleFVxl3IyxVnNODyAu1kI71XWOsA66bwCsOqN4AuNiWwrS+ZSvzwnFAAAA",
+  "color": "#e8e5e2"
+ },
+ "grass-silhouette": {
+  "slug": "grass-silhouette",
+  "source": "anna-khromova-0Jt-aK-2ev0-unsplash.jpg",
+  "alt": "Wild grass seed heads silhouetted against a soft grey sky",
+  "collection": "wild",
+  "credit": "Anna Khromova / Unsplash",
+  "width": 3578,
+  "height": 5368,
+  "ratio": 0.6665,
+  "widths": [
+   480,
+   960,
+   1440,
+   2048,
+   2560
+  ],
+  "base": "/media/images/grass-silhouette/grass-silhouette",
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAwCdASoQABgAPtFUo0uoJKMhsAgBABoJZwAAKHqtWWsv7Whg6AD51uZ1S0lKqMCfAA5mk9CO2jnmijkZ4Mftv8ihpKqRBmouMt81Nvx49M8XzduelySj8DufstwA",
+  "color": "#6e6867"
+ },
+ "window-to-meadow": {
+  "slug": "window-to-meadow",
+  "source": "sumaid-pal-singh-bakshi-iYhnjjzrRMI-unsplash.jpg",
+  "alt": "Artwork: a circular opening in a concrete wall framing green rolling hills",
+  "collection": "about",
+  "credit": "Sumaid Pal Singh Bakshi / Unsplash",
+  "width": 12639,
+  "height": 8847,
+  "ratio": 1.4286,
+  "widths": [
+   480,
+   960,
+   1440,
+   2048,
+   2560
+  ],
+  "base": "/media/images/window-to-meadow/window-to-meadow",
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAADQBACdASoYABEAPtFgqU+oJSOiKAgBABoJZACdITuA0rrlL6qLApNeUtANeeRioADxD1OUXNTrUKtUqFzXIi/WONr65V8zyyQIHEJcImp5vfGW2TnnTzlFPk9+qcPq3qVTJbuFXX1nPo6Gjt3YYbtbvVN5q1kkImpfR0NVbkpqj+OTEAc+GicCMcqbuYYJOTjiIFblsQ0Rf7ijQIAAAA==",
+  "color": "#908d6d"
+ }
+}

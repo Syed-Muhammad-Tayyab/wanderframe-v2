@@ -1,0 +1,68 @@
+export const experiences = [
+  {
+    slug: 'adventure',
+    title: 'Adventure',
+    image: 'mountain-cloud-summit',
+    text: 'Long days on foot, exposed views and weather you plan around. For travellers who want effort to be part of the reward.',
+    ideas: ['Multi-day hut treks', 'Ridge walks with an early start', 'Coastal scrambles at low tide'],
+    landscapes: ['high-peaks', 'open-coast'],
+  },
+  {
+    slug: 'nature',
+    title: 'Nature & wildlife',
+    image: 'deer-at-dusk',
+    text: 'Quiet hours in fields, forests and on lake shores, watching what lives there without disturbing it.',
+    ideas: ['Dawn wildlife walks', 'Birding at field edges', 'Forest bathing on marked trails'],
+    landscapes: ['wild-meadows', 'autumn-forests', 'still-waters'],
+  },
+  {
+    slug: 'cultural',
+    title: 'Cultural travel',
+    image: 'berries-distant-spire',
+    text: 'Villages, markets and old buildings that sit inside the landscape rather than apart from it.',
+    ideas: ['Village walks between valleys', 'Local food in season', 'Talking with hut and farm owners'],
+    landscapes: ['autumn-forests', 'high-peaks'],
+  },
+  {
+    slug: 'historical',
+    title: 'Historical places',
+    image: 'berries-distant-spire',
+    text: 'Towers, churches and old routes that show how people have lived with these landscapes over centuries.',
+    ideas: ['Old trade and pilgrim paths', 'Hilltop towers and viewpoints', 'Local museums and archives'],
+    landscapes: ['autumn-forests'],
+  },
+  {
+    slug: 'mountain',
+    title: 'Mountain tourism',
+    image: 'alpine-hut-peaks',
+    text: 'From gentle meadow paths to high trails, with huts and viewpoints to aim for.',
+    ideas: ['Meadow walks below the peaks', 'Cable-car viewpoints', 'Sunrise from a hut terrace'],
+    landscapes: ['high-peaks'],
+  },
+  {
+    slug: 'family',
+    title: 'Family travel',
+    image: 'alpine-lake-shore',
+    text: 'Level paths, safe shores and short distances, so everyone arrives with energy left for the view.',
+    ideas: ['Lakeside loop paths', 'Lifeguarded beaches', 'Wildlife spotting games'],
+    landscapes: ['still-waters', 'open-coast', 'wild-meadows'],
+  },
+  {
+    slug: 'luxury',
+    title: 'Luxury travel',
+    image: 'palm-blue-sky',
+    text: 'Slow mornings, private terraces and space. Comfort that leaves room for the landscape outside.',
+    ideas: ['Shoreline stays with sunset views', 'Private guided walks', 'Unhurried long-stay itineraries'],
+    landscapes: ['open-coast', 'still-waters'],
+  },
+  {
+    slug: 'photography',
+    title: 'Photography trips',
+    image: 'goldfinches-thistle',
+    text: 'Trips built around light: where to stand, what time to arrive and how long to wait.',
+    ideas: ['Golden-hour schedules', 'Long exposures on water', 'Wildlife with a long lens'],
+    landscapes: ['high-peaks', 'still-waters', 'wild-meadows', 'autumn-forests', 'open-coast'],
+  },
+]
+
+export const getExperience = (slug) => experiences.find((e) => e.slug === slug)

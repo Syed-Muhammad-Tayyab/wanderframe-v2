@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest an improvement or a new destination
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like added or changed?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Who does it help, and how?
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources (for destination facts)
+      description: Links that verify any facts you'd like published.

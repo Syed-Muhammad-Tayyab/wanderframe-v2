@@ -1,0 +1,36 @@
+name: Bug report
+description: Something on the site doesn't work or looks wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for reporting. Developed by Syed Muhammad Tayyab."
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      placeholder: /destinations/high-peaks
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open …\n2. Scroll to …\n3. Click …"
+  - type: input
+    id: browser
+    attributes:
+      label: Browser, device and screen size
+      placeholder: Chrome 131, Windows 11, 1920×1080
+  - type: checkboxes
+    id: motion
+    attributes:
+      label: Accessibility settings
+      options:
+        - label: Reduce motion is turned on

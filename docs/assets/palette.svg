@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-label="Wanderframe colour palette">
+  <!-- Developed by Syed Muhammad Tayyab -->
+  <defs>
+    <linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#FFB020"/><stop offset=".5" stop-color="#FF5A6E"/><stop offset="1" stop-color="#8A5CFF"/></linearGradient>
+    <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#22C3EE"/><stop offset=".55" stop-color="#20C9A6"/><stop offset="1" stop-color="#A3E635"/></linearGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF7FF"/><stop offset=".52" stop-color="#FFF0F4"/><stop offset="1" stop-color="#FFF7E2"/></linearGradient>
+    <style>.t{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;font-size:13px;fill:#13202D}.m{fill:#4E5D6C;font-size:12px}</style>
+  </defs>
+  <rect width="1000" height="230" rx="18" fill="#FFFFFF" stroke="#E6ECF2"/>
+  <g transform="translate(24,24)">
+    <rect width="140" height="70" rx="12" fill="#FFFFFF" stroke="#DDE5EC"/><text class="t" x="0" y="92">Paper</text><text class="t m" x="0" y="108">#FFFFFF</text>
+    <rect x="160" width="140" height="70" rx="12" fill="#F3F7FB"/><text class="t" x="160" y="92">Cloud</text><text class="t m" x="160" y="108">#F3F7FB</text>
+    <rect x="320" width="140" height="70" rx="12" fill="#13202D"/><text class="t" x="320" y="92">Ink</text><text class="t m" x="320" y="108">#13202D</text>
+    <rect x="480" width="140" height="70" rx="12" fill="#4E5D6C"/><text class="t" x="480" y="92">Slate</text><text class="t m" x="480" y="108">#4E5D6C</text>
+    <rect x="640" width="140" height="70" rx="12" fill="#E0245E"/><text class="t" x="640" y="92">Accent</text><text class="t m" x="640" y="108">#E0245E</text>
+    <rect x="800" width="152" height="70" rx="12" fill="#8A5CFF"/><text class="t" x="800" y="92">Violet</text><text class="t m" x="800" y="108">#8A5CFF</text>
+  </g>
+  <g transform="translate(24,148)">
+    <rect width="300" height="40" rx="12" fill="url(#s)"/><text class="t" x="0" y="58">Sunrise gradient · buttons, wordmark</text>
+    <rect x="320" width="300" height="40" rx="12" fill="url(#l)"/><text class="t" x="320" y="58">Lagoon gradient · rules, accents</text>
+    <rect x="640" width="312" height="40" rx="12" fill="url(#d)" stroke="#E6ECF2"/><text class="t" x="640" y="58">Dawn gradient · light sections</text>
+  </g>
+</svg>
