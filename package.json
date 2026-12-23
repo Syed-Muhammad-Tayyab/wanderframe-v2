@@ -5,10 +5,10 @@
   "description": "Wanderframe \u2014 cinematic tourism website. Developed by Syed Muhammad Tayyab",
   "author": "Syed Muhammad Tayyab",
   "license": "MIT",
-  "homepage": "https://github.com/Syed-Muhammad-Tayyab/wanderframe#readme",
+  "homepage": "https://github.com/Syed-Muhammad-Tayyab/wanderframe-v2#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Syed-Muhammad-Tayyab/wanderframe.git"
+    "url": "git+https://github.com/Syed-Muhammad-Tayyab/wanderframe-v2.git"
   },
   "keywords": [
     "tourism",

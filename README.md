@@ -5,7 +5,7 @@
 
 <img src="docs/assets/banner.svg" alt="Wanderframe — Travel by landscape" width="100%" />
 
-<a href="https://github.com/Syed-Muhammad-Tayyab/wanderframe">
+<a href="https://github.com/Syed-Muhammad-Tayyab/wanderframe-v2">
   <img src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=700&size=24&duration=3200&pause=900&color=FF5A6E&center=true&vCenter=true&width=760&lines=A+cinematic+tourism+website+built+around+real+photographs;Five+landscapes%3A+peaks%2C+waters%2C+coast%2C+forests%2C+meadows;Pinned+scroll+stories%2C+3D+photo+ring%2C+smooth+scrolling;Bright%2C+fast%2C+accessible+and+fully+responsive" alt="Typing intro" />
 </a>
 
@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/Port-3000-FFB020?style=flat-square" alt="Port 3000" />
   <img src="https://img.shields.io/badge/Node-%E2%89%A520.19-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node 20.19+" />
   <img src="https://img.shields.io/badge/License-MIT-13202D?style=flat-square" alt="MIT licence" />
-  <img src="https://img.shields.io/github/last-commit/Syed-Muhammad-Tayyab/wanderframe?style=flat-square&color=22C3EE" alt="Last commit" />
+  <img src="https://img.shields.io/github/last-commit/Syed-Muhammad-Tayyab/wanderframe-v2?style=flat-square&color=22C3EE" alt="Last commit" />
 </p>
 
 <p>
@@ -310,8 +310,8 @@ With **reduce motion** on, Lenis is off, pins and scrubs are skipped, the landsc
 
 ```bash
 # 1. Clone
-git clone https://github.com/Syed-Muhammad-Tayyab/wanderframe.git
-cd wanderframe
+git clone https://github.com/Syed-Muhammad-Tayyab/wanderframe-v2.git
+cd wanderframe-v2
 
 # 2. Install
 npm install
@@ -387,6 +387,10 @@ Add each new photo to the `ASSETS` list in `scripts/optimize_images.py` first. T
 ---
 
 ## ☁️ Deployment
+
+🌍 **Live on GitHub Pages:** https://syed-muhammad-tayyab.github.io/wanderframe-v2/
+
+Every push to `main` deploys through [`pages.yml`](.github/workflows/pages.yml). One-time setup: **Settings → Pages → Source → GitHub Actions**.
 
 <details open>
 <summary><b>▲ Vercel</b></summary>

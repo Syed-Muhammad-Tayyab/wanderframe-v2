@@ -11,8 +11,8 @@ Thanks for wanting to improve Wanderframe. Small, focused pull requests are easi
 ## Set up
 
 ```bash
-git clone https://github.com/Syed-Muhammad-Tayyab/wanderframe.git
-cd wanderframe
+git clone https://github.com/Syed-Muhammad-Tayyab/wanderframe-v2.git
+cd wanderframe-v2
 npm install
 npm run dev          # http://localhost:3000
 ```
