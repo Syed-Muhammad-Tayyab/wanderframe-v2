@@ -1,4 +1,9 @@
-import media from '../data/media.json'
+import data from '../data/media.json'
+
+// Files in public/ need the site's base path ('/' normally, '/wanderframe-v2/' on GitHub Pages).
+export const asset = (path) => import.meta.env.BASE_URL + path.replace(/^\//, '')
+
+const media = Object.fromEntries(Object.entries(data).map(([slug, m]) => [slug, { ...m, base: asset(m.base) }]))
 
 export const getMedia = (slug) => {
   const m = media[slug]
@@ -20,11 +25,11 @@ export const allMedia = media
 export const video = {
   'beach-dusk': {
     alt: 'Two deck chairs on an empty beach as waves roll in under a cloudy golden sunset',
-    poster: '/media/video/beach-dusk-poster.webp',
+    poster: asset('/media/video/beach-dusk-poster.webp'),
     sources: [
-      { src: '/media/video/beach-dusk-720.webm', type: 'video/webm' },
-      { src: '/media/video/beach-dusk-720.mp4', type: 'video/mp4', media: '(max-width: 900px)' },
-      { src: '/media/video/beach-dusk-1080.mp4', type: 'video/mp4' },
+      { src: asset('/media/video/beach-dusk-720.webm'), type: 'video/webm' },
+      { src: asset('/media/video/beach-dusk-720.mp4'), type: 'video/mp4', media: '(max-width: 900px)' },
+      { src: asset('/media/video/beach-dusk-1080.mp4'), type: 'video/mp4' },
     ],
   },
 }
