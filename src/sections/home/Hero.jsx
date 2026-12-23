@@ -2,7 +2,7 @@ import { useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { gsap, useGSAP, prefersReducedMotion } from '../../lib/gsap'
 import { useMediaQuery } from '../../lib/useMedia'
-import { video } from '../../lib/media'
+import { asset, video } from '../../lib/media'
 import Img from '../../components/Img'
 import SplitText from '../../components/SplitText'
 import Magnetic from '../../components/Magnetic'
@@ -48,8 +48,8 @@ export default function Hero() {
               autoPlay={!prefersReducedMotion()} muted loop playsInline preload="metadata"
               poster={v.poster} aria-label={v.alt}
             >
-              <source src="/media/video/beach-dusk-720.webm" type="video/webm" />
-              <source src="/media/video/beach-dusk-720.mp4" type="video/mp4" />
+              <source src={asset('/media/video/beach-dusk-720.webm')} type="video/webm" />
+              <source src={asset('/media/video/beach-dusk-720.mp4')} type="video/mp4" />
             </video>
           ) : (
             <Img slug="mountain-cloud-summit" priority sizes="100vw" className="w-full h-full" />
