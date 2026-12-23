@@ -43,7 +43,7 @@ export default function Footer() {
 
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-between t-note">
           <p>© {year} {site.name}. Photographs remain the property of their credited photographers.</p>
-          <a href={site.developerUrl} target="_blank" rel="noreferrer" className="link-line">{site.developer}</a>
+          <p>Developed by <a href={site.developerUrl} target="_blank" rel="noreferrer" className="link-line underline underline-offset-4">{site.developerName}</a></p>
         </div>
       </div>
     </footer>
